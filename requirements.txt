@@ -1,0 +1,15 @@
+streamlit
+PyPDF2
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+bitsandbytes
+accelerate
+python-dotenv
+jupyterlab
