@@ -36,7 +36,7 @@ cp .env.example .env            # keys can also be entered in the Streamlit side
 streamlit run apps/document_qa_rag.py
 ```
 
-The local Zephyr app needs a CUDA GPU (≈6 GB VRAM in 4-bit) for reasonable speed.
+The local Zephyr app needs a CUDA GPU for reasonable speed (the model is loaded in 4-bit with bitsandbytes).
 
 ## Design decisions
 
