@@ -51,6 +51,6 @@ Hybrid BM25 + vector retrieval · re-ranking · citation highlighting · RAGAS e
 
 ## Author
 
-**Ahmed Ashraf AbdelTawab**, AI Engineer · [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-aa00b5304) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
+**Ahmed Ashraf AbdelTawab**, AI Engineer · [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-ai) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
 
 MIT License.
